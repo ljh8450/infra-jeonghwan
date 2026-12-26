@@ -1,0 +1,9 @@
+[
+  {
+    "saved_at": "2026-12-26T09:10:21.850421+09:00",
+    "session_id": "01a2afae-5610-7173-beea-4d4c3ef83d29",
+    "turn_id": "01a2afaf-2374-7cb0-9fdf-77454ac7c8d6",
+    "cwd": "C:\\infra-jeonghwan",
+    "prompt": "지금 instruction remote를 [https://github.com/sesac-ddm-4-web/infra.git](https://github.com/sesac-ddm-4-web/infra.git) 로 바꾸고 싶어\n"
+  }
+]
